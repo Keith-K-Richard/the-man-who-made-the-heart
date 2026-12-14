@@ -1,0 +1,99 @@
+@font-face{font-family:"Literata";font-style:normal;font-display:swap;font-weight:200 900;src:url(fonts/literata-latin-opsz-normal.woff2) format("woff2-variations")}
+@font-face{font-family:"Literata";font-style:italic;font-display:swap;font-weight:200 900;src:url(fonts/literata-latin-opsz-italic.woff2) format("woff2-variations")}
+@font-face{font-family:"Kalam";font-style:normal;font-display:swap;font-weight:400;src:url(fonts/kalam-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Kalam";font-style:normal;font-display:swap;font-weight:700;src:url(fonts/kalam-latin-700-normal.woff2) format("woff2")}
+:root{
+  --paper:#FAFBFD;
+  --wash:#E4ECF6;
+  --ink:#16294A;
+  --river:#2F5C9A;
+  --heart:#C9252C;
+  --pencil:#5E6878;
+  --rule:#BFD0E6;
+  --serif:"Literata",Georgia,"Times New Roman",serif;
+  --hand:"Kalam","Comic Sans MS",cursive;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);font-size:1.125rem;line-height:1.65;font-optical-sizing:auto}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--river);text-underline-offset:.2em}
+a:hover{color:var(--ink)}
+:focus-visible{outline:3px solid var(--heart);outline-offset:3px}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.5rem}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem 1rem;z-index:9}
+
+/* header */
+.site-head{display:flex;justify-content:space-between;align-items:baseline;padding:1.5rem 0;gap:1rem;flex-wrap:wrap}
+.site-head .name{font-weight:600;font-size:1.05rem;letter-spacing:.01em;text-decoration:none;color:var(--ink)}
+.site-head nav a{margin:0 1.25rem 0 0;font-size:.95rem;text-decoration:none;color:var(--pencil)}
+.site-head nav{margin-left:auto}
+.site-head nav a:last-child{margin-right:0}
+.site-head nav a:hover{color:var(--ink)}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(2rem,6vw,5rem);align-items:center;padding:clamp(1.5rem,5vw,4rem) 0 clamp(3rem,7vw,6rem)}
+.hero blockquote{margin:0}
+.hero blockquote p{font-size:clamp(2.2rem,5.2vw,4.1rem);line-height:1.08;font-weight:500;letter-spacing:-.015em;margin:0 0 1.25rem;text-wrap:balance}
+.hero cite{display:block;font-style:normal;color:var(--pencil);font-size:1rem;max-width:30rem}
+.hero .pitch{margin:2rem 0 0;max-width:32rem}
+.cover{transform:rotate(1.2deg);box-shadow:0 1px 2px rgba(22,41,74,.18),0 18px 40px -12px rgba(22,41,74,.35);border-radius:2px}
+
+/* signup */
+.signup{margin-top:1.75rem;max-width:32rem}
+.signup label{display:block;font-weight:600;margin-bottom:.5rem}
+.signup .row{display:flex;gap:.5rem;flex-wrap:wrap}
+.signup input[type=email]{flex:1 1 15rem;font:inherit;font-size:1rem;padding:.8rem 1rem;border:1.5px solid var(--ink);border-radius:3px;background:#fff;color:var(--ink)}
+.signup button{font:inherit;font-size:1rem;font-weight:600;padding:.8rem 1.25rem;border:0;border-radius:3px;background:var(--heart);color:#fff;cursor:pointer}
+.signup button:hover{background:#A91D23}
+.signup .fine{font-size:.85rem;color:var(--pencil);margin:.6rem 0 0}
+.signup .status{font-size:.95rem;margin:.6rem 0 0;min-height:1.4em}
+
+/* sections */
+section{padding:clamp(3rem,7vw,5.5rem) 0}
+h2{font-size:clamp(1.6rem,3vw,2.2rem);line-height:1.2;font-weight:500;margin:0 0 1.5rem;letter-spacing:-.01em}
+.band{background:var(--wash)}
+
+/* opening pages */
+.opening{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,38rem) minmax(0,1fr)}
+.opening .page{grid-column:2}
+.opening .page p{margin:0 0 1.1em;font-size:1.2rem;line-height:1.75}
+.opening .page p:first-child::first-letter{float:left;font-size:3.6em;line-height:.85;padding:.08em .08em 0 0;color:var(--heart);font-weight:500}
+.opening .more{margin-top:2rem;font-size:1rem;color:var(--pencil)}
+
+/* notebook */
+.notebook-wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(2rem,6vw,5rem);align-items:center}
+.notebook{background:#fff;border-radius:2px;padding:2.2rem 2rem 2.4rem 4.2rem;transform:rotate(-1.5deg);box-shadow:0 1px 2px rgba(22,41,74,.12),0 14px 30px -14px rgba(22,41,74,.3);
+  background-image:linear-gradient(90deg,transparent 3.1rem,rgba(201,37,44,.45) 3.1rem,rgba(201,37,44,.45) calc(3.1rem + 1.5px),transparent calc(3.1rem + 1.5px)),
+  repeating-linear-gradient(to bottom,transparent 0,transparent calc(2rem - 1px),var(--rule) calc(2rem - 1px),var(--rule) 2rem);
+  background-position:0 0,0 1.55rem;font-family:var(--hand);font-size:1.3rem;line-height:2rem;color:#22325A}
+.notebook h3{font:inherit;font-weight:700;margin:0;text-decoration:underline double;text-underline-offset:.25em}
+.notebook ol{margin:0;padding:0;list-style:none}
+.notebook li{margin:0}
+.notebook-wrap figcaption{color:var(--pencil);font-size:1rem}
+.notebook-wrap .say p{margin:0 0 1rem}
+
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,6vw,5rem)}
+.about p{margin:0 0 1rem;max-width:34rem}
+
+/* footer */
+footer{padding:3rem 0;color:var(--pencil);font-size:.9rem;border-top:1px solid var(--rule)}
+footer p{margin:.25rem 0}
+
+/* chapter page */
+.chapter{max-width:38rem;margin:0 auto;padding:2rem 1.5rem 4rem}
+.chapter h1{font-size:clamp(2rem,5vw,3rem);font-weight:500;line-height:1.1;margin:2rem 0 .5rem;letter-spacing:-.015em}
+.chapter .sub{color:var(--pencil);margin:0 0 3rem}
+.chapter h2{font-size:1.3rem;margin:3rem 0 1rem;color:var(--river)}
+.chapter p{margin:0 0 1.1em;font-size:1.2rem;line-height:1.78;hyphens:auto}
+.chapter .end{margin-top:3rem;padding-top:2rem;border-top:1px solid var(--rule)}
+
+@media (max-width:760px){
+  .hero,.notebook-wrap,.about{grid-template-columns:1fr}
+  .hero .cover-col{max-width:14rem;margin:0 auto}
+  .notebook{padding-left:3.6rem;font-size:1.15rem}
+  .notebook{background-image:linear-gradient(90deg,transparent 2.6rem,rgba(201,37,44,.45) 2.6rem,rgba(201,37,44,.45) calc(2.6rem + 1.5px),transparent calc(2.6rem + 1.5px)),repeating-linear-gradient(to bottom,transparent 0,transparent calc(2rem - 1px),var(--rule) calc(2rem - 1px),var(--rule) 2rem)}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
